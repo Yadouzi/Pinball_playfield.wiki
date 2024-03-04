@@ -1,6 +1,6 @@
 Welcome to the Pinball_playfield wiki!
 
-### **Directory**
+# **Directory**
 <br><br>
 
-# **[Proposal]()**
+## **[Proposal]()**
