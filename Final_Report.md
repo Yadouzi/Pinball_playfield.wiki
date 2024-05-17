@@ -33,7 +33,7 @@
   <img src="https://github.com/Yadouzi/Pinball_playfield/blob/main/Servo_motor.jpg" alt="Servo Motor" width="250">
   <img src="https://github.com/Yadouzi/Pinball_playfield/blob/main/wires.jpg" alt="Male to Female wires" width="300">
   <img src="https://github.com/Yadouzi/Pinball_playfield/blob/main/Screenshot%202024-05-17%20161210.png" alt="LED" width="260">
-  <img src="https://github.com/Yadouzi/Pinball_playfield/blob/main/Screenshot%202024-05-17%20161442.png" alt="330 ohm Resistor" width="90">
+  <img src="https://github.com/Yadouzi/Pinball_playfield/blob/main/Screenshot%202024-05-17%20161442.png" alt="330 ohm Resistor" width="80">
 </p>
 
 ---
