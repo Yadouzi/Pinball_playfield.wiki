@@ -1,9 +1,9 @@
 ### Playfield Layout
 <p align= "left">
   <img src="https://github.com/Yadouzi/Pinball_playfield/blob/main/4d0d2eac036cabb72b98ba5c974a3de.jpg" width="200">
-  For players, playfield is one of the most interesting part of pinball machines. It is the main part players interact with the machine. The arrangement of obstacles and positions of ball drop on the playfield affect the difficulty of the game and influence the strategies players use to score points. In our design, there are three hole for ball drop, and each of them worth 5, 20, and 50 points respectively. The upper side of the playfield is embedded with servo motor, which rotates from 0 degree to 180 degrees covered by flower-shaped cardboard.
+  For players, playfield is one of the most interesting part of pinball machines. It is the main part players interact with the machine. The arrangement of obstacles and positions of ball drop on the playfield affect the difficulty of the game and influence the strategies players use to score points. In our design, there are three hole for ball drop, and each of them worth 5, 20, and 50 points respectively. The upper side of the playfield is embedded with servo motor, which rotates from 0 degree to 180 degrees, covered by flower-shaped cardboard.
 </p>
-# 
+
 ---
 
 ### Components in Game Field
