@@ -1,22 +1,24 @@
+### Playfield Layout
+<p align= "left">
+  <img src="https://github.com/Yadouzi/Pinball_playfield/blob/main/4d0d2eac036cabb72b98ba5c974a3de.jpg" width="200">
+  For players, playfield is one of the most interesting part of pinball machines. It is the main part players interact with the machine. The arrangement of obstacles and positions of ball drop on the playfield affect the difficulty of the game and influence the strategies players use to score points. In our design, there are three hole for ball drop, and each of them worth 5, 20, and 50 points respectively. The upper side of the playfield is embedded with servo motor, which rotates from 0 degree to 180 degrees covered by flower-shaped cardboard.
+</p>
+# 
+---
+
 ### Components in Game Field
 
 - **Arduino Uno Rev3:** provide power to sensors and collect information from the field.
 
-
 - **Photoresistor:** detects marble when it passes by a specific point on the field.
-
 
 - **IR Sensors:** detect marble when it drops underneath the surface of the play field.
 
-
 - **Servo Motor:** rotates the flower-shaped cardboard to change marble's trajectory when marble heats it.
 
+- **LED Light:** a signal of indicating the marble passes through the specific spot rewarded with extra point on the field. If it's on, the marble has slid across the photoresistor.
 
-- **LED Light:** a signal of indicating the marble passes through the specific spot rewarded with extra point on the field. If it's on, the marble has passes upon the photoresistor.
-
-
-- **330 ohm resistor:**
-
+- **330 ohm resistor:** to help photoresistor create voltage divider so the difference in resistance is big enough to be distinguished.
 
 - **Male to Female Wires:** connect electrical components with the Arduino board over the play field.
 
