@@ -6,6 +6,11 @@
 
 ---
 
+### Design Process and Difficulty Encountered
+
+
+---
+
 ### Components in Game Field
 
 - **Arduino Uno Rev3:** provide power to sensors and collect information from the field.
