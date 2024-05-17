@@ -21,8 +21,18 @@
 - **Male to Female Wires:** connect electrical components with the Arduino board over the play field.
 
 
-### Components Images
+---
 
+### Components Images
+<p align = "center">
+  <img src= "https://github.com/Yadouzi/Pinball_playfield/blob/main/a6465b56ea49ace48fd9f1fcaeaba93.jpg" alt="Arduino Uno" width = "300">
+  <img src="https://github.com/Yadouzi/Pinball_playfield/blob/main/2-light-dependent-resistor-science-photo-library.jpg" alt="Photoresistor" width="300">
+  <img src="https://github.com/Yadouzi/Pinball_playfield/blob/main/IR_sensor.jpg" alt="IR Sensor" width="300">
+  <img src="https://github.com/Yadouzi/Pinball_playfield/blob/main/Servo_motor.jpg" alt="Servo Motor" width="300">
+  <img src="https://github.com/Yadouzi/Pinball_playfield/blob/main/wires.jpg" alt="Male to Female wires" width="300">
+  <img src="https://github.com/Yadouzi/Pinball_playfield/blob/main/Screenshot%202024-05-17%20161210.png" alt="LED" width="300">
+  <img src="https://github.com/Yadouzi/Pinball_playfield/blob/main/Screenshot%202024-05-17%20161442.png" alt="330 ohm Resistor" width="90">
+</p>
 
 ---
 
