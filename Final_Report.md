@@ -44,6 +44,12 @@ Ultrasonic sensor, photoresistor and tilt sensor are the first three choices I p
 
 ---
 
+### Arduino Code
+  <img src= "https://github.com/Yadouzi/Pinball_playfield/blob/main/Screenshot%202024-05-17%20203718.png" width = "300">
+  <img src= "https://github.com/Yadouzi/Pinball_playfield/blob/main/Screenshot%202024-05-17%20203912.png" width = "400">
+
+---
+
 ### Cost of the Project
 
 | Component                 | Quantity | Unit Cost (USD) | Total Cost (USD) |
