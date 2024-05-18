@@ -9,6 +9,8 @@
 
 ### Design Process and Difficulty Encountered
 Ultrasonic sensor, photoresistor and tilt sensor are the first three choices I planned for marble detection. However, ultrasonic sensor is not ideal for pinball motion detection because the noise and vibrations can interfere with the ultrasonic sensor's operation, leading to inaccurate readings. Then I focused on photoresistors and tilt sensors. Tilt sensors are working accurately, yet it's hard to place it into the field due to its working principle. If we use spring or rubber band to move tilt sensor back to original place after marble falls, it'll be crowded underneath the cardboard which would make marbles stuck inside. Even though I still believe there's some way to work out with tilt sensors, we switched to IR sensors as recommended by our classmates due to limited time remaining. IR sensors are ideal to detect ball drop at holes, however it's difficult for it to detect the middle drop behind flippers, since there are too much noises created by surrounding cardboard, detection angles and possible movement around. So we eventually decided to use time constraints instead of detecting ball drop at the very bottom as suggested by our classmates. Photoresistor, the last choice on my list, works very ideally and precisely in this project whenever marble cross through. Hence, I firmly believe there are more ways of utilizing photoresistors in this project.
+</p>
+To better support the power system on the playfield, I tried 9 volt battery pack. Yet the brightness of LEDs were still very small if I meant to wiring more than 1 LED to the photoresistor. 
 
 ---
 
